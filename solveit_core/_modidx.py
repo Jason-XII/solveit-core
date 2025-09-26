@@ -5,4 +5,10 @@ d = { 'settings': { 'branch': 'main',
                 'doc_host': 'https://Jason-XII.github.io',
                 'git_url': 'https://github.com/Jason-XII/solveit-core',
                 'lib_path': 'solveit_core'},
-  'syms': {'solveit_core.core': {'solveit_core.core.foo': ('core.html#foo', 'solveit_core/core.py')}}}
+  'syms': { 'solveit_core.core': { 'solveit_core.core.Client': ('core.html#client', 'solveit_core/core.py'),
+                                   'solveit_core.core.Client.__init__': ('core.html#client.__init__', 'solveit_core/core.py'),
+                                   'solveit_core.core.Client.ask': ('core.html#client.ask', 'solveit_core/core.py'),
+                                   'solveit_core.core.Client.check_stop_reason': ( 'core.html#client.check_stop_reason',
+                                                                                   'solveit_core/core.py'),
+                                   'solveit_core.core.Client.stream_answer': ('core.html#client.stream_answer', 'solveit_core/core.py'),
+                                   'solveit_core.core.create_client': ('core.html#create_client', 'solveit_core/core.py')}}}
