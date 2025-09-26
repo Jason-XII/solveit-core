@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "solveit-core"
+  site-url: "https://Jason-XII.github.io/solveit-core"
+  description: "A package that aims to replicate the solveit model demonstrated in Jeremy's video."
+  repo-branch: main
+  repo-url: "https://github.com/Jason-XII/solveit-core"
